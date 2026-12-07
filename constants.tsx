@@ -113,6 +113,7 @@ export const INSTALLED_APPS: AppConfig[] = [
   { id: AppID.Worldbook, name: '世界书', icon: 'Worldbook', color: 'indigo' },
   { id: AppID.HotNews, name: '热点', icon: 'HotNews', color: 'red' },
   { id: AppID.FAQ, name: '使用帮助', icon: 'FAQ', color: 'indigo' },
+  { id: AppID.ImageGen, name: '专属画室', icon: 'Image', color: 'pink' },
   { id: AppID.Gallery, name: '相册', icon: 'Gallery', color: 'orange' },
   // iOS 包不带小红书，两个 App 不进桌面（docs/ios-package.md）；openApp 里另有一道闸。
   ...(packageHas('xiaohongshu') ? [
