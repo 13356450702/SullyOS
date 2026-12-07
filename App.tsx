@@ -19,7 +19,7 @@ import AmsgOwnerConflictNotice from './components/AmsgOwnerConflictNotice';
 import AmsgRescueAlert from './components/AmsgRescueAlert';
 import { isIOSStandaloneWebApp } from './utils/iosStandalone';
 import { installDevDebugLifecycleCapture } from './utils/devDebug';
-
+import ImageGenApp from './apps/ImageGenApp';
 const App: React.FC = () => {
   React.useEffect(() => {
     // 常驻监听前后台 / 焦点 / 网络事件；抓不抓由 devDebug 的 lifecycle 类勾选决定
@@ -61,6 +61,10 @@ const App: React.FC = () => {
             <RemoteVectorUpgradeNotice />
           </OSProvider>
         </div>
+        {/* 强行测试显示画室 */}
+      <div style={{ position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh', zIndex: 9999, backgroundColor: '#fff' }}>
+        <ImageGenApp />
+      </div>
       </div>
       <BuildBadge />
       <CanaryDot />
